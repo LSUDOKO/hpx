@@ -2,12 +2,12 @@ Test project /tmp/hpx-seven-20261221.OQ29Oh/pidfd-clang-build
     Start 1: pidfd_launch
 1/4 Test #1: pidfd_launch .....................   Passed    0.03 sec
     Start 2: wait_for_exit_for
-2/4 Test #2: wait_for_exit_for ................   Passed    0.15 sec
+2/4 Test #2: wait_for_exit_for ................   Passed    0.18 sec
     Start 3: failed_launch
-3/4 Test #3: failed_launch ....................   Passed    0.01 sec
+3/4 Test #3: failed_launch ....................   Passed    0.02 sec
     Start 4: process_group
-4/4 Test #4: process_group ....................   Passed   10.08 sec
+4/4 Test #4: process_group ....................   Passed   10.14 sec
 
 100% tests passed out of 4
 
-Total Test time (real) =  10.28 sec
+Total Test time (real) =  10.37 sec

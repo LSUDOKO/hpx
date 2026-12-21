@@ -33,13 +33,16 @@ test 821
 821: Handshake error 12: launch=-1, errno=12, waitpid=-1, wait errno=10, test cleanup=0.
 821: Repeated launch failures: descriptors before=4, after=4.
 821: Public execute: pid=-1, fork errors=1, launch errors=1, successes=0.
+821: Group probe error 1: isolated test exit=0.
+821: Group probe error 38: isolated test exit=0.
+821: Group probe error 22: isolated test exit=0.
 821: Base command is "/tmp/hpx-seven-20261221.OQ29Oh/pidfd-hpx-build/bin/pidfd_launch_test --hpx:threads=1"
 821: Executing command: /tmp/hpx-seven-20261221.OQ29Oh/pidfd-hpx-build/bin/pidfd_launch_test --hpx:threads=1
-1/1 Test #821: tests.unit.modules.process_local.pidfd_launch ...   Passed    0.07 sec
+1/1 Test #821: tests.unit.modules.process_local.pidfd_launch ...   Passed    0.09 sec
 
 The following tests passed:
 	tests.unit.modules.process_local.pidfd_launch
 
 100% tests passed out of 1
 
-Total Test time (real) =   0.11 sec
+Total Test time (real) =   0.13 sec

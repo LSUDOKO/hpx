@@ -1,0 +1,38 @@
+Original PR #8793 child implementation; native module harness
+Captured: 2026-12-21T21:35:57.078264+05:30
+Fixture source commit: 8dedf0cfa47951e95e9ab6d05f4ee02883492fab
+Identical fixture SHA256: 2b4a6d1f766eff15312455497fa4ccb5c019f1ede28f0a6f8435588b0a11719b
+$ ctest --test-dir /tmp/hpx-seven-20261221.OQ29Oh/pidfd-before-build -R '^pidfd_launch$' --output-on-failure
+Output excerpt; the full, unedited output is saved beside this image.
+1/1 Test #1: pidfd_launch .....................***Failed    4.03 sec
+/tmp/hpx-seven-20261221.OQ29Oh/8782/libs/core/process_local/tests/unit/pidfd_launch.cpp(65): test 'pid == -1' failed in function 'test_poll_failure': '1943010' != '-1'
+Handshake error 22: launch=1943010, errno=22, waitpid=-1, wait errno=10, test cleanup=1.
+/tmp/hpx-seven-20261221.OQ29Oh/8782/libs/core/process_local/tests/unit/pidfd_launch.cpp(65): test 'pid == -1' failed in function 'test_poll_failure': '1943011' != '-1'
+Handshake error 12: launch=1943011, errno=12, waitpid=-1, wait errno=10, test cleanup=1.
+Repeated launch failures: descriptors before=5, after=5.
+/tmp/hpx-seven-20261221.OQ29Oh/8782/libs/core/process_local/tests/unit/pidfd_launch.cpp(169): test 'child.pid == -1' failed in function 'test_execute_failure': '1943028' != '-1'
+/tmp/hpx-seven-20261221.OQ29Oh/8782/libs/core/process_local/tests/unit/pidfd_launch.cpp(170): test '!child.handle' failed in function 'test_execute_failure'
+/tmp/hpx-seven-20261221.OQ29Oh/8782/libs/core/process_local/tests/unit/pidfd_launch.cpp(171): test 'fork_errors == 1' failed in function 'test_execute_failure': '0' != '1'
+/tmp/hpx-seven-20261221.OQ29Oh/8782/libs/core/process_local/tests/unit/pidfd_launch.cpp(172): test 'launch_errors == 1' failed in function 'test_execute_failure': '0' != '1'
+/tmp/hpx-seven-20261221.OQ29Oh/8782/libs/core/process_local/tests/unit/pidfd_launch.cpp(173): test 'successes == 0' failed in function 'test_execute_failure': '1' != '0'
+/tmp/hpx-seven-20261221.OQ29Oh/8782/libs/core/process_local/tests/unit/pidfd_launch.cpp(174): test 'observed_error == 12' failed in function 'test_execute_failure': '0' != '12'
+Public execute: pid=1943028, fork errors=0, launch errors=0, successes=1.
+/tmp/hpx-seven-20261221.OQ29Oh/8782/libs/core/process_local/tests/unit/pidfd_launch.cpp(216): test 'child.handle->group_target(child.pid) == child.pid' failed in function 'test_group_probe_failure': '-8' != '1943032'
+/tmp/hpx-seven-20261221.OQ29Oh/8782/libs/core/process_local/tests/unit/pidfd_launch.cpp(220): test 'exited.has_value()' failed in function 'test_group_probe_failure'
+0 sanity checks and 26 tests failed.
+/tmp/hpx-seven-20261221.OQ29Oh/8782/libs/core/process_local/tests/unit/pidfd_launch.cpp(240): test '(((status) & 0xff00) >> 8) == 0' failed in function 'test_group_probe_failure': '1' != '0'
+Group probe error 1: isolated test exit=1.
+/tmp/hpx-seven-20261221.OQ29Oh/8782/libs/core/process_local/tests/unit/pidfd_launch.cpp(216): test 'child.handle->group_target(child.pid) == child.pid' failed in function 'test_group_probe_failure': '-8' != '1943037'
+/tmp/hpx-seven-20261221.OQ29Oh/8782/libs/core/process_local/tests/unit/pidfd_launch.cpp(220): test 'exited.has_value()' failed in function 'test_group_probe_failure'
+0 sanity checks and 27 tests failed.
+/tmp/hpx-seven-20261221.OQ29Oh/8782/libs/core/process_local/tests/unit/pidfd_launch.cpp(240): test '(((status) & 0xff00) >> 8) == 0' failed in function 'test_group_probe_failure': '1' != '0'
+Group probe error 38: isolated test exit=1.
+0 sanity checks and 26 tests failed.
+/tmp/hpx-seven-20261221.OQ29Oh/8782/libs/core/process_local/tests/unit/pidfd_launch.cpp(240): test '(((status) & 0xff00) >> 8) == 0' failed in function 'test_group_probe_failure': '1' != '0'
+Group probe error 22: isolated test exit=1.
+0 sanity checks and 27 tests failed.
+0% tests passed, 1 tests failed out of 1
+Total Test time (real) =   4.03 sec
+Errors while running CTest
+Actual ctest exit status: 8
+Baseline test cleanup=1 means the TEST collected a returned child.

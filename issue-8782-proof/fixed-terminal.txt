@@ -1,0 +1,19 @@
+Fixed launch implementation; actual HPX CMake target (GCC 16)
+Captured: 2026-12-21T21:36:02.828147+05:30
+Fixture source commit: 8dedf0cfa47951e95e9ab6d05f4ee02883492fab
+Identical fixture SHA256: 2b4a6d1f766eff15312455497fa4ccb5c019f1ede28f0a6f8435588b0a11719b
+$ ctest --test-dir /tmp/hpx-seven-20261221.OQ29Oh/pidfd-hpx-build -R 'tests.unit.modules.process_local.pidfd_launch$' -V
+Output excerpt; the full, unedited output is saved beside this image.
+821: Handshake error 22: launch=-1, errno=22, waitpid=-1, wait errno=10, test cleanup=0.
+821: Handshake error 12: launch=-1, errno=12, waitpid=-1, wait errno=10, test cleanup=0.
+821: Repeated launch failures: descriptors before=4, after=4.
+821: Public execute: pid=-1, fork errors=1, launch errors=1, successes=0.
+821: Group probe error 1: isolated test exit=0.
+821: Group probe error 38: isolated test exit=0.
+821: Group probe error 22: isolated test exit=0.
+1/1 Test #821: tests.unit.modules.process_local.pidfd_launch ...   Passed    0.09 sec
+The following tests passed:
+100% tests passed out of 1
+Total Test time (real) =   0.13 sec
+Actual ctest exit status: 0
+Baseline test cleanup=1 means the TEST collected a returned child.

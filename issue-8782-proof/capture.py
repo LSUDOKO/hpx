@@ -75,6 +75,7 @@ if args.mode in ("baseline", "fixed"):
             "test_execute_failure", "Repeated launch failures:",
             "Public execute:", "sanity checks", "tests passed",
             "Total Test time", "Test #", "Errors while running CTest",
+            "Group probe error", "test_group_probe_failure",
         )):
             print(line)
 else:

@@ -1,20 +1,20 @@
 Four actual HPX CMake process tests (GCC 16)
-Captured: 2026-12-21T19:43:57.281158+05:30
-Fixture source commit: 2e3e4e49a5fd3f503de7cc2c8ab470e230094b4d
-Identical fixture SHA256: a0ba398ae71f355c12d74a56f7c9b2ef32c1ab9680ed6c38a5a0cf73bbf54fa2
+Captured: 2026-12-21T21:36:03.719781+05:30
+Fixture source commit: 8dedf0cfa47951e95e9ab6d05f4ee02883492fab
+Identical fixture SHA256: 2b4a6d1f766eff15312455497fa4ccb5c019f1ede28f0a6f8435588b0a11719b
 $ ctest --test-dir /tmp/hpx-seven-20261221.OQ29Oh/pidfd-hpx-build -R 'tests.unit.modules.process_local.(pidfd_launch|wait_for_exit_for|failed_launch|process_group)$' --output-on-failure
 Test project /tmp/hpx-seven-20261221.OQ29Oh/pidfd-hpx-build
     Start 817: tests.unit.modules.process_local.process_group
-1/4 Test #817: tests.unit.modules.process_local.process_group .......   Passed   10.14 sec
+1/4 Test #817: tests.unit.modules.process_local.process_group .......   Passed   10.18 sec
     Start 819: tests.unit.modules.process_local.wait_for_exit_for
-2/4 Test #819: tests.unit.modules.process_local.wait_for_exit_for ...   Passed    0.20 sec
+2/4 Test #819: tests.unit.modules.process_local.wait_for_exit_for ...   Passed    0.21 sec
     Start 820: tests.unit.modules.process_local.failed_launch
 3/4 Test #820: tests.unit.modules.process_local.failed_launch .......   Passed    0.07 sec
     Start 821: tests.unit.modules.process_local.pidfd_launch
-4/4 Test #821: tests.unit.modules.process_local.pidfd_launch ........   Passed    0.07 sec
+4/4 Test #821: tests.unit.modules.process_local.pidfd_launch ........   Passed    0.09 sec
 
 100% tests passed out of 4
 
-Total Test time (real) =  10.51 sec
+Total Test time (real) =  10.59 sec
 Actual ctest exit status: 0
 Baseline test cleanup=1 means the TEST collected a returned child.
