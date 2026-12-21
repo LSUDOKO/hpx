@@ -1,0 +1,20 @@
+Process module and four native tests compiled with Clang 23
+Captured: 2026-12-21T19:44:08.413170+05:30
+Fixture source commit: 2e3e4e49a5fd3f503de7cc2c8ab470e230094b4d
+Identical fixture SHA256: a0ba398ae71f355c12d74a56f7c9b2ef32c1ab9680ed6c38a5a0cf73bbf54fa2
+$ ctest --test-dir /tmp/hpx-seven-20261221.OQ29Oh/pidfd-clang-build --output-on-failure
+Test project /tmp/hpx-seven-20261221.OQ29Oh/pidfd-clang-build
+    Start 1: pidfd_launch
+1/4 Test #1: pidfd_launch .....................   Passed    0.03 sec
+    Start 2: wait_for_exit_for
+2/4 Test #2: wait_for_exit_for ................   Passed    0.15 sec
+    Start 3: failed_launch
+3/4 Test #3: failed_launch ....................   Passed    0.01 sec
+    Start 4: process_group
+4/4 Test #4: process_group ....................   Passed   10.08 sec
+
+100% tests passed out of 4
+
+Total Test time (real) =  10.28 sec
+Actual ctest exit status: 0
+Baseline test cleanup=1 means the TEST collected a returned child.

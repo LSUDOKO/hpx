@@ -1,0 +1,57 @@
+Test project /tmp/hpx-seven-20261221.OQ29Oh/pidfd-before-build
+    Start 1: pidfd_launch
+1/1 Test #1: pidfd_launch .....................***Failed    0.02 sec
+/tmp/hpx-seven-20261221.OQ29Oh/8782/libs/core/process_local/tests/unit/pidfd_launch.cpp(60): test 'pid == -1' failed in function 'test_poll_failure': '1910233' != '-1'
+Handshake error 22: launch=1910233, errno=22, waitpid=-1, wait errno=10, test cleanup=1.
+/tmp/hpx-seven-20261221.OQ29Oh/8782/libs/core/process_local/tests/unit/pidfd_launch.cpp(60): test 'pid == -1' failed in function 'test_poll_failure': '1910234' != '-1'
+Handshake error 12: launch=1910234, errno=12, waitpid=-1, wait errno=10, test cleanup=1.
+/tmp/hpx-seven-20261221.OQ29Oh/8782/libs/core/process_local/tests/unit/pidfd_launch.cpp(60): test 'pid == -1' failed in function 'test_poll_failure': '1910235' != '-1'
+Handshake error 22: launch=1910235, errno=22, waitpid=-1, wait errno=10, test cleanup=1.
+/tmp/hpx-seven-20261221.OQ29Oh/8782/libs/core/process_local/tests/unit/pidfd_launch.cpp(60): test 'pid == -1' failed in function 'test_poll_failure': '1910236' != '-1'
+Handshake error 12: launch=1910236, errno=12, waitpid=-1, wait errno=10, test cleanup=1.
+/tmp/hpx-seven-20261221.OQ29Oh/8782/libs/core/process_local/tests/unit/pidfd_launch.cpp(60): test 'pid == -1' failed in function 'test_poll_failure': '1910237' != '-1'
+Handshake error 22: launch=1910237, errno=22, waitpid=-1, wait errno=10, test cleanup=1.
+/tmp/hpx-seven-20261221.OQ29Oh/8782/libs/core/process_local/tests/unit/pidfd_launch.cpp(60): test 'pid == -1' failed in function 'test_poll_failure': '1910238' != '-1'
+Handshake error 12: launch=1910238, errno=12, waitpid=-1, wait errno=10, test cleanup=1.
+/tmp/hpx-seven-20261221.OQ29Oh/8782/libs/core/process_local/tests/unit/pidfd_launch.cpp(60): test 'pid == -1' failed in function 'test_poll_failure': '1910239' != '-1'
+Handshake error 22: launch=1910239, errno=22, waitpid=-1, wait errno=10, test cleanup=1.
+/tmp/hpx-seven-20261221.OQ29Oh/8782/libs/core/process_local/tests/unit/pidfd_launch.cpp(60): test 'pid == -1' failed in function 'test_poll_failure': '1910240' != '-1'
+Handshake error 12: launch=1910240, errno=12, waitpid=-1, wait errno=10, test cleanup=1.
+/tmp/hpx-seven-20261221.OQ29Oh/8782/libs/core/process_local/tests/unit/pidfd_launch.cpp(60): test 'pid == -1' failed in function 'test_poll_failure': '1910241' != '-1'
+Handshake error 22: launch=1910241, errno=22, waitpid=-1, wait errno=10, test cleanup=1.
+/tmp/hpx-seven-20261221.OQ29Oh/8782/libs/core/process_local/tests/unit/pidfd_launch.cpp(60): test 'pid == -1' failed in function 'test_poll_failure': '1910242' != '-1'
+Handshake error 12: launch=1910242, errno=12, waitpid=-1, wait errno=10, test cleanup=1.
+/tmp/hpx-seven-20261221.OQ29Oh/8782/libs/core/process_local/tests/unit/pidfd_launch.cpp(60): test 'pid == -1' failed in function 'test_poll_failure': '1910243' != '-1'
+Handshake error 22: launch=1910243, errno=22, waitpid=-1, wait errno=10, test cleanup=1.
+/tmp/hpx-seven-20261221.OQ29Oh/8782/libs/core/process_local/tests/unit/pidfd_launch.cpp(60): test 'pid == -1' failed in function 'test_poll_failure': '1910244' != '-1'
+Handshake error 12: launch=1910244, errno=12, waitpid=-1, wait errno=10, test cleanup=1.
+/tmp/hpx-seven-20261221.OQ29Oh/8782/libs/core/process_local/tests/unit/pidfd_launch.cpp(60): test 'pid == -1' failed in function 'test_poll_failure': '1910245' != '-1'
+Handshake error 22: launch=1910245, errno=22, waitpid=-1, wait errno=10, test cleanup=1.
+/tmp/hpx-seven-20261221.OQ29Oh/8782/libs/core/process_local/tests/unit/pidfd_launch.cpp(60): test 'pid == -1' failed in function 'test_poll_failure': '1910246' != '-1'
+Handshake error 12: launch=1910246, errno=12, waitpid=-1, wait errno=10, test cleanup=1.
+/tmp/hpx-seven-20261221.OQ29Oh/8782/libs/core/process_local/tests/unit/pidfd_launch.cpp(60): test 'pid == -1' failed in function 'test_poll_failure': '1910247' != '-1'
+Handshake error 22: launch=1910247, errno=22, waitpid=-1, wait errno=10, test cleanup=1.
+/tmp/hpx-seven-20261221.OQ29Oh/8782/libs/core/process_local/tests/unit/pidfd_launch.cpp(60): test 'pid == -1' failed in function 'test_poll_failure': '1910248' != '-1'
+Handshake error 12: launch=1910248, errno=12, waitpid=-1, wait errno=10, test cleanup=1.
+/tmp/hpx-seven-20261221.OQ29Oh/8782/libs/core/process_local/tests/unit/pidfd_launch.cpp(60): test 'pid == -1' failed in function 'test_poll_failure': '1910249' != '-1'
+Handshake error 22: launch=1910249, errno=22, waitpid=-1, wait errno=10, test cleanup=1.
+/tmp/hpx-seven-20261221.OQ29Oh/8782/libs/core/process_local/tests/unit/pidfd_launch.cpp(60): test 'pid == -1' failed in function 'test_poll_failure': '1910250' != '-1'
+Handshake error 12: launch=1910250, errno=12, waitpid=-1, wait errno=10, test cleanup=1.
+Repeated launch failures: descriptors before=5, after=5.
+/tmp/hpx-seven-20261221.OQ29Oh/8782/libs/core/process_local/tests/unit/pidfd_launch.cpp(164): test 'child.pid == -1' failed in function 'test_execute_failure': '1910251' != '-1'
+/tmp/hpx-seven-20261221.OQ29Oh/8782/libs/core/process_local/tests/unit/pidfd_launch.cpp(165): test '!child.handle' failed in function 'test_execute_failure'
+/tmp/hpx-seven-20261221.OQ29Oh/8782/libs/core/process_local/tests/unit/pidfd_launch.cpp(166): test 'fork_errors == 1' failed in function 'test_execute_failure': '0' != '1'
+/tmp/hpx-seven-20261221.OQ29Oh/8782/libs/core/process_local/tests/unit/pidfd_launch.cpp(167): test 'launch_errors == 1' failed in function 'test_execute_failure': '0' != '1'
+/tmp/hpx-seven-20261221.OQ29Oh/8782/libs/core/process_local/tests/unit/pidfd_launch.cpp(168): test 'successes == 0' failed in function 'test_execute_failure': '1' != '0'
+/tmp/hpx-seven-20261221.OQ29Oh/8782/libs/core/process_local/tests/unit/pidfd_launch.cpp(169): test 'observed_error == 12' failed in function 'test_execute_failure': '0' != '12'
+Public execute: pid=1910251, fork errors=0, launch errors=0, successes=1.
+0 sanity checks and 24 tests failed.
+
+
+0% tests passed, 1 tests failed out of 1
+
+Total Test time (real) =   0.02 sec
+
+The following tests FAILED:
+	  1 - pidfd_launch (Failed)
+Errors while running CTest

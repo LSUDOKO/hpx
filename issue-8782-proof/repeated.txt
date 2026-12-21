@@ -1,0 +1,25 @@
+Test project /tmp/hpx-seven-20261221.OQ29Oh/pidfd-hpx-build
+    Start 821: tests.unit.modules.process_local.pidfd_launch (run 1/10)
+    Test #821: tests.unit.modules.process_local.pidfd_launch ...   Passed    0.08 sec
+    Start 821: tests.unit.modules.process_local.pidfd_launch (run 2/10)
+    Test #821: tests.unit.modules.process_local.pidfd_launch ...   Passed    0.08 sec
+    Start 821: tests.unit.modules.process_local.pidfd_launch (run 3/10)
+    Test #821: tests.unit.modules.process_local.pidfd_launch ...   Passed    0.08 sec
+    Start 821: tests.unit.modules.process_local.pidfd_launch (run 4/10)
+    Test #821: tests.unit.modules.process_local.pidfd_launch ...   Passed    0.07 sec
+    Start 821: tests.unit.modules.process_local.pidfd_launch (run 5/10)
+    Test #821: tests.unit.modules.process_local.pidfd_launch ...   Passed    0.07 sec
+    Start 821: tests.unit.modules.process_local.pidfd_launch (run 6/10)
+    Test #821: tests.unit.modules.process_local.pidfd_launch ...   Passed    0.07 sec
+    Start 821: tests.unit.modules.process_local.pidfd_launch (run 7/10)
+    Test #821: tests.unit.modules.process_local.pidfd_launch ...   Passed    0.07 sec
+    Start 821: tests.unit.modules.process_local.pidfd_launch (run 8/10)
+    Test #821: tests.unit.modules.process_local.pidfd_launch ...   Passed    0.07 sec
+    Start 821: tests.unit.modules.process_local.pidfd_launch (run 9/10)
+    Test #821: tests.unit.modules.process_local.pidfd_launch ...   Passed    0.07 sec
+    Start 821: tests.unit.modules.process_local.pidfd_launch (run 10/10)
+1/1 Test #821: tests.unit.modules.process_local.pidfd_launch ...   Passed    0.07 sec
+
+100% tests passed out of 1
+
+Total Test time (real) =   0.78 sec

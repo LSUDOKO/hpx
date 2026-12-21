@@ -1,0 +1,45 @@
+UpdateCTestConfiguration  from :/tmp/hpx-seven-20261221.OQ29Oh/pidfd-hpx-build/DartConfiguration.tcl
+Parse Config file:/tmp/hpx-seven-20261221.OQ29Oh/pidfd-hpx-build/DartConfiguration.tcl
+Test project /tmp/hpx-seven-20261221.OQ29Oh/pidfd-hpx-build
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 821
+    Start 821: tests.unit.modules.process_local.pidfd_launch
+
+821: Test command: /home/arpit/.local/bin/python3.14 "/tmp/hpx-seven-20261221.OQ29Oh/pidfd-hpx-build/bin/hpxrun.py" "/tmp/hpx-seven-20261221.OQ29Oh/pidfd-hpx-build/bin/pidfd_launch_test" "-e" "0" "-t" "1" "-v" "--"
+821: Working Directory: /tmp/hpx-seven-20261221.OQ29Oh/pidfd-hpx-build/libs/core/process_local/tests/unit
+821: Test timeout computed to be: 1500
+821: Handshake error 22: launch=-1, errno=22, waitpid=-1, wait errno=10, test cleanup=0.
+821: Handshake error 12: launch=-1, errno=12, waitpid=-1, wait errno=10, test cleanup=0.
+821: Handshake error 22: launch=-1, errno=22, waitpid=-1, wait errno=10, test cleanup=0.
+821: Handshake error 12: launch=-1, errno=12, waitpid=-1, wait errno=10, test cleanup=0.
+821: Handshake error 22: launch=-1, errno=22, waitpid=-1, wait errno=10, test cleanup=0.
+821: Handshake error 12: launch=-1, errno=12, waitpid=-1, wait errno=10, test cleanup=0.
+821: Handshake error 22: launch=-1, errno=22, waitpid=-1, wait errno=10, test cleanup=0.
+821: Handshake error 12: launch=-1, errno=12, waitpid=-1, wait errno=10, test cleanup=0.
+821: Handshake error 22: launch=-1, errno=22, waitpid=-1, wait errno=10, test cleanup=0.
+821: Handshake error 12: launch=-1, errno=12, waitpid=-1, wait errno=10, test cleanup=0.
+821: Handshake error 22: launch=-1, errno=22, waitpid=-1, wait errno=10, test cleanup=0.
+821: Handshake error 12: launch=-1, errno=12, waitpid=-1, wait errno=10, test cleanup=0.
+821: Handshake error 22: launch=-1, errno=22, waitpid=-1, wait errno=10, test cleanup=0.
+821: Handshake error 12: launch=-1, errno=12, waitpid=-1, wait errno=10, test cleanup=0.
+821: Handshake error 22: launch=-1, errno=22, waitpid=-1, wait errno=10, test cleanup=0.
+821: Handshake error 12: launch=-1, errno=12, waitpid=-1, wait errno=10, test cleanup=0.
+821: Handshake error 22: launch=-1, errno=22, waitpid=-1, wait errno=10, test cleanup=0.
+821: Handshake error 12: launch=-1, errno=12, waitpid=-1, wait errno=10, test cleanup=0.
+821: Repeated launch failures: descriptors before=4, after=4.
+821: Public execute: pid=-1, fork errors=1, launch errors=1, successes=0.
+821: Base command is "/tmp/hpx-seven-20261221.OQ29Oh/pidfd-hpx-build/bin/pidfd_launch_test --hpx:threads=1"
+821: Executing command: /tmp/hpx-seven-20261221.OQ29Oh/pidfd-hpx-build/bin/pidfd_launch_test --hpx:threads=1
+1/1 Test #821: tests.unit.modules.process_local.pidfd_launch ...   Passed    0.07 sec
+
+The following tests passed:
+	tests.unit.modules.process_local.pidfd_launch
+
+100% tests passed out of 1
+
+Total Test time (real) =   0.11 sec
